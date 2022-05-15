@@ -1,5 +1,5 @@
 |**Sl.no**|**Name**|**Address**|**Branch**|**Photo**|**Interests**|
 |-----|----|-------|------|-----|---------|
 |1|Bhakti T Betageri|plotno10,durgamatagalli,shahunagar,belgaum|Electronics||Reading|
-|2|Mohit kumar|H.No 266,Golmuri,Jamshedpur,Jharkhand|Computer Science||Coding|
+|2|Mohit kumar|H.No 266,Golmuri,Jamshedpur,Jharkhand|Computer Science|![](https://github.com/A-division-2021-22/Group9repo/blob/main/WhatsApp%20Image%202022-05-15%20at%208.22.15%20PM.jpeg?raw=true)|Coding|
 |3|Pratham mangalekar|Oppsite to marathi school Angol,Belgaum|Computer science|  |Playing football|
