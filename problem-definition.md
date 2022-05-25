@@ -1,5 +1,3 @@
-# 1. Problem Definition
-
 ## Need statement
 * The Tata music company produces instrumental and traditional music because of the increase in manual work the company is opting a musical bot.
 ### 1.1 Questions and Answers
