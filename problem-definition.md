@@ -9,3 +9,7 @@
 |4|How do you want your controls?|Buttons|Objective|
 |5|Do you have any design preferences?|Decent and Vibrant|Objective|
 |6|||Function|
+|7|||Function|
+|8|||Function|
+|9|||Function|
+|10|||Function|
