@@ -18,6 +18,8 @@
 |13|||constraint|
 |14|||constraint|
 |15|||constraint|
+|16|||
+|17|||
 
 ## Identifying Client's Ojectives
 |SI.NO|Objectives|
@@ -40,7 +42,7 @@
 |04||
 |05||
 
-Problem Definition version 1.2:
+## Problem Definition version 1.2:
 
 ## 1.4 Established Functions
 |SI.no|Functions|
