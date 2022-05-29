@@ -8,16 +8,16 @@
 |03.|What quality level are you expecting?|Of sustainable and good quality|Objective|
 |04.|How do you want your controls?|Buttons|Objective|
 |05.|Do you have any design preferences?|Decent and Vibrant|Objective|
-|06.|||Function|
-|07.|||Function|
-|08.|||Function|
-|09.|||Function|
-|10.|||Function|
-|11.|||constraint|
-|12.|||constraint|
-|13.|||constraint|
-|14.|||constraint|
-|15.|||constraint|
+|06.|Should give an indication at the start and end of the music|yes there will be an indication|Function|
+|07.|The system should give a beep sound whenever there is some kind of damage in the bot |there will be a sensor fixed |Function|
+|08.|The bot should be digitalized|the bot will be digitalized and easy to control|Function|
+|09.|The bot should consume less power||Function|
+|10.|Long lasting battery||Function|
+|11.|Only one instrument is needed||constraint|
+|12.|1-2 tunes should be played||constraint|
+|13.|Sound should play between 20-20000Hz||constraint|
+|14.|the cost of musical bot is below 5000 ||constraint|
+|15.|2ft*2ft size of the bot||constraint|
 |16.|||
 |17.|||
 
