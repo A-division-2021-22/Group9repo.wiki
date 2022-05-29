@@ -38,7 +38,7 @@
 |05.||
 |06.||
 
-## Problem definition version 1.1:
+## Problem definition version 1.1:_Design a portable and easy to use musical bot for  entertainment . The instrument to be used should be of good quality and should play clear notes and the user should not be bored of using it. The instrument should be coated with an insulated material which should be eco-friendly_ 
 
 ## 1.4 Identify Constraints
 |SI.no|Constraints|
@@ -51,7 +51,7 @@
 |06.||
 |07.||
 
-## Problem Definition version 1.2:
+## Problem Definition version 1.2:_Design a portable and easy to use musical bot for entertainment as there in increase in manual work in todays life there has to be an entertaining machine which plays music automatically we require only one musical bot of medium size which must be able to play at lease 1-2 tunes of about 20-20000Hz for a longer duration  budget is below 5000/-
 
 ## 1.5 Established Functions
 |SI.no|Functions|
