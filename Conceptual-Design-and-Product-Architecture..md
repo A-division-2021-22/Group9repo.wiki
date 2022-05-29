@@ -1,11 +1,11 @@
 ## 2.1 Establishing Functions
 |SI.no|Functions|
 |-----|---------|
-|01.||
-|02.||
-|03.||
-|04.||
-|05.||
+|01.|The bot should give an indication to start and end music|
+|02.|The system should give a beep sound whenever there is some kind of damage in the bot|
+|03.|The bot should be digitalized|
+|04.|Should play music for a longer duration|
+|05.|Should play with different tunes|
 
 ## 2.2 Function Tree
 
