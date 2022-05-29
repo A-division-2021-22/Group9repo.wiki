@@ -1,5 +1,5 @@
 ## Need statement:
-* The Tata music company produces instrumental and traditional music because of the increase in manual work the company is opting a musical bot.
+* The Tata music company produces instrumental and traditional music because of the increase in manual work the company is opting for a musical bot.
 ### 1.1 Questions and Answers
 |SI NO.|Questions|Answers|Objective/Functions/Constraint| 
 |------|---------|-------|------------------------------|
