@@ -11,56 +11,46 @@
 |06.|Should give an indication at the start and end of the music?|yes there will be an indication|Function|
 |07.|Should the system give a beep sound whenever there is some kind of damage in the bot?|there will be a sensor fixed |Function|
 |08.|Should the bot be digitalized?|the bot will be digitalized and easy to control|Function|
-|09.|Power consummation?|The bot should consume less power||Function|
+|09.|Power consummation?|The bot should consume less power|Function|
 |10.|How do you like your battery?|long lasting battery|Function|
 |11.|How many instruments are required in your bot?|Only one instrument is needed|constraint|
 |12.|How tunes do you desire to play?|1-2 tunes should be played|constraint|
 |13.|What should be the frequency of sound?|Sound should play between 20-20000Hz|constraint|
 |14.|What is your budget?|the cost of musical bot is below 5000|constraint|
 |15.|What should be the size of your bot?|2ft*2ft size of the bot|constraint|
-|16.|||
-|17.|||
 
-## 1.2 Basic Survey and Requirements
-|SI.no|Observations from surveys|Requirements|
-|-----|-------------------------|------------|
-|01.|||
-|02.|||
-|03.|||
-
-## 1.3 Identifying Client's Objectives
+## 1.2 Identifying Client's Objectives
 |SI.NO|Objectives|
 |-----|----------|
-|01.||
-|02.||
-|03.||
-|04.||
-|05.||
-|06.||
+|01.|The instruments used in the bot should be of fine quality.|
+|02.|The musical bot should be portable.|
+|03.|The musical bot should serve the user purpose.|
+|04.|Smooth running of the controls is expected.|
+|05.|There should be best sound/music quality|
+|06.|It should be of a decent design.|
 
 ## Problem definition version 1.1:
-Design a portable and easy to use musical bot for  entertainment . The instrument to be used should be of good quality and should play clear notes and the user should not be bored of using it. The instrument should be coated with an insulated material which should be eco-friendly_ 
+* Design a portable and easy to use musical bot for  entertainment . The instrument to be used should be of good quality and should play clear notes and the user should not be bored of using it. The instrument should be coated with an insulated material which should be eco-friendly.
 
-## 1.4 Identify Constraints
+## 1.3 Identify Constraints
 |SI.no|Constraints|
 |-----|-----------|
-|01.||
-|02.||
-|03.||
-|04.||
-|05.||
-|06.||
-|07.||
+|01.|The budget should not exceed 5000.|
+|02.|There should be a minimum of 1tune.|
+|03.|The frequency of the sound should be within 20000hz.|
+|04.|The musical bot should be under the given size specifications.|
+|05.|Only one instrument is needed.
 
 ## Problem Definition version 1.2:
-Design a portable and easy to use musical bot for entertainment as there in increase in manual work in todays life there has to be an entertaining machine which plays music automatically we require only one musical bot of medium size which must be able to play at lease 1-2 tunes of about 20-20000Hz for a longer duration  budget is below 5000/-
+* Design a portable and easy to use musical bot for entertainment as there in increase in manual work in todays life there has to be an entertaining machine which plays music automatically we require only one musical bot of medium size which must be able to play at lease 1-2 tunes of about 20-20000Hz for a longer duration  budget is below 5000/-
 
-## 1.5 Established Functions
+## 1.4 Established Functions
 |SI.no|Functions|
 |-----|---------|
-|01.||
-|02.||
-|03.||
-|04.||
+|01.|The bot should consume less power.|
+|02.|The bot should give indications.|
+|03.|The bot should be digitalized.|
+|04.|the bot should have good battery life.|
 
 ## Problem Definition Version 1.3:
+* 
