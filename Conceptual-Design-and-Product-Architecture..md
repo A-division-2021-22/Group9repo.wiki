@@ -6,6 +6,7 @@
 |03.|The bot should be digitalized|
 |04.|Should play music for a longer duration|
 |05.|Should play with different tunes|
+|06.|should play different rhymes for kid|
 
 ## 2.2 Function Tree
 
@@ -14,7 +15,11 @@
 ## 2.4 Sub Systems Identified
 
 ## 2.5 Establishing Means- Morphological Chart
-
+|Serial no.|Function|Means 1|Means 2|Means 3|Means 4|
+|----------|--------|-------|-------|-------|-------|
+|01|Indication|LED light|Beep sound|Buzzer||
+|02|Digitalization|Switching on/off through voice control|display panel|touch screen||
+|03|Regulating Speed of stick|Buttons|Regulator|Touch screen||
 ## 2.6 Concept Generation
 
 ### 2.6.1 Concept 1
