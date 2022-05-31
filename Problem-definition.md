@@ -8,16 +8,16 @@
 |03.|What quality level are you expecting?|Of sustainable and good quality|Objective|
 |04.|How do you want your controls?|Buttons|Objective|
 |05.|Do you have any design preferences?|Decent and Vibrant|Objective|
-|06.|Should give an indication at the start and end of the music|yes there will be an indication|Function|
-|07.|The system should give a beep sound whenever there is some kind of damage in the bot |there will be a sensor fixed |Function|
-|08.|The bot should be digitalized|the bot will be digitalized and easy to control|Function|
-|09.|The bot should consume less power||Function|
-|10.|Long lasting battery||Function|
-|11.|Only one instrument is needed||constraint|
-|12.|1-2 tunes should be played||constraint|
-|13.|Sound should play between 20-20000Hz||constraint|
-|14.|the cost of musical bot is below 5000 ||constraint|
-|15.|2ft*2ft size of the bot||constraint|
+|06.|Should give an indication at the start and end of the music?|yes there will be an indication|Function|
+|07.|Should the system give a beep sound whenever there is some kind of damage in the bot?|there will be a sensor fixed |Function|
+|08.|Should the bot be digitalized?|the bot will be digitalized and easy to control|Function|
+|09.|Power consummation?|The bot should consume less power||Function|
+|10.|How do you like your battery?|long lasting battery|Function|
+|11.|How many instruments are required in your bot?|Only one instrument is needed|constraint|
+|12.|How tunes do you desire to play?|1-2 tunes should be played|constraint|
+|13.|What should be the frequency of sound?|Sound should play between 20-20000Hz|constraint|
+|14.|What is your budget?|the cost of musical bot is below 5000|constraint|
+|15.|What should be the size of your bot?|2ft*2ft size of the bot|constraint|
 |16.|||
 |17.|||
 
