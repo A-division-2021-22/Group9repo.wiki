@@ -9,8 +9,6 @@
 |06.|should play different rhymes for kid|
 
 ## 2.2 Function Tree
-            |musical bot|
-            |-----------|
 
 
 
