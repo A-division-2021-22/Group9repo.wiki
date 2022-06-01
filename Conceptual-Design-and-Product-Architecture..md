@@ -9,7 +9,7 @@
 |06.|should play different rhymes for kid|
 
 ## 2.2 Function Tree
-
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/72a3be7b13a7cce31952b0098f518ed12cc05457/func%20tree-page0001.jpg" height=400 width=800>
 
 
 
@@ -17,8 +17,7 @@
 
 
 ## 2.5 Establishing Means- Morphological Chart
-|Serial no.|Function|Means 1|Means 2|Means 3|Means 4|
-|----------|--------|-------|-------|-------|-------|
-|01|Indication|LED light|Beep sound|Buzzer||
-|02|Digitalization|Switching on/off through voice control|display panel|touch screen||
-|03|Regulating Speed of stick|Buttons|Regulator|Touch screen||
+|Serial no.|Function|Means 1|Means 2|Means 3|
+|----------|--------|-------|-------|-------|
+|01|Indication|LED light|Speaker|Buzzer|
+|02|Control|Buttons|Sensor|Regulator|
