@@ -10,3 +10,4 @@
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/37744f462c95cbd472331a61140d561db4ad96a9/bhakti.jpeg" height=400 width=400>
 
 ### 2.6.4 Concept 4
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/2d075329759df330ef737b30d6f6c619e2b9613d/pratham1.jpeg" height=400 width=400>
