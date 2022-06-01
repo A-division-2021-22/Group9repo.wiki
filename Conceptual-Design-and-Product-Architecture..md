@@ -32,3 +32,4 @@
 ### 2.6.3 Concept 3
 <img src="https://github.com/A-division-2021-22/Group9repo/blob/main/bhakti.jpeg?raw=true"height=400 width=400>
 ### 2.6.4 Concept 4
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/de6c95a27ace4c52f725c0528ce3ed6f8dc53136/s1%20(2).jpeg"height=400 width=400>
