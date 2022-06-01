@@ -26,7 +26,7 @@
 |02.|The musical bot should be portable.|
 |03.|The musical bot should serve the user purpose.|
 |04.|Smooth running of the controls is expected.|
-|05.|There should be best sound/music quality|
+|05.|There should be best sound/music quality.|
 |06.|It should be of a decent design.|
 
 ## Problem definition version 1.1:
@@ -53,4 +53,4 @@
 |04.|the bot should have good battery life.|
 
 ## Problem Definition Version 1.3:
-* 
+Functions of the musical bot will be firstly it will be easy to use all the age groups can use it for entertainment and power consumption is less. Of course as it a robot we have added digital controls on it we can switch it on from distance .Children above 4 years can use it .The bot plays the drum with the rhyme beat and entertains the kids. Machine should not exceed the volume of 5 cubic feet.in reference with its battery capacity it should play for at least 3 hours. Should be made of high quality material . Should play clear notes .
