@@ -19,5 +19,5 @@
 ## 2.5 Establishing Means- Morphological Chart
 |Serial no.|Function|Means 1|Means 2|Means 3|
 |----------|--------|-------|-------|-------|
-|01|Indication|LED light|Speaker|Buzzer|
+|01|Indication|Led light<img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/ae9307f0670435a4f527db9808f7da636ef6509a/LED.jpg" height=100 width=100>|Speaker|Buzzer|
 |02|Control|Buttons|Sensor|Regulator|
