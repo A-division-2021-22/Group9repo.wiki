@@ -25,7 +25,7 @@
 |01|Indication|LED light|Beep sound|Buzzer||
 |02|Digitalization|Switching on/off through voice control|display panel|touch screen||
 |03|Regulating Speed of stick|Buttons|Regulator|Touch screen||
-## 2.6 Concept Generation
+## Concept Generation
 
 ### 2.6.1 Concept 1
 ### 2.6.2 Concept 2
