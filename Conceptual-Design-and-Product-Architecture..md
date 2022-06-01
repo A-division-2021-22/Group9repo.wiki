@@ -15,7 +15,6 @@
 
 ## 2.3 Functional Clustering
 
-## 2.4 Sub Systems Identified
 
 ## 2.5 Establishing Means- Morphological Chart
 |Serial no.|Function|Means 1|Means 2|Means 3|Means 4|
