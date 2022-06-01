@@ -7,5 +7,6 @@
 <img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/0bd752843d4182a2e16c7f77a139356c14bb132a/pratham%20manglekar.jpeg" height=400 width=400>
 
 ### 2.6.3 Concept 3
+<img src="https://raw.githubusercontent.com/A-division-2021-22/Group9repo/37744f462c95cbd472331a61140d561db4ad96a9/bhakti.jpeg" height=400 width=400>
 
 ### 2.6.4 Concept 4
