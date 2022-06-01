@@ -9,6 +9,11 @@
 |06.|should play different rhymes for kid|
 
 ## 2.2 Function Tree
+            |musical bot|
+            |-----------|
+
+
+
 
 ## 2.3 Functional Clustering
 
